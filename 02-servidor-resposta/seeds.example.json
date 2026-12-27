@@ -1,0 +1,9 @@
+[
+  {
+    "email": "seed@exemplo.com",
+    "imap_host": "imap.exemplo.com",
+    "imap_port": 993,
+    "imap_pass": "",
+    "enabled": true
+  }
+]

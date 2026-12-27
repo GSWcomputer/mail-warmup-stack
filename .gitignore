@@ -1,0 +1,14 @@
+*.env
+.env
+mail-setup.conf
+bounces.txt
+priority_seeds.txt
+dns-pendente-*.txt
+*.pem
+*.key
+*.crt
+*.private
+*.db
+__pycache__/
+*.pyc
+.DS_Store
