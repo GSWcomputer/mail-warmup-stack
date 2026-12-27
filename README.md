@@ -7,7 +7,7 @@ Projeto dividido em duas partes para reutilizacao propria ou de seguidores:
 ## Instalacao rapida em outra VPS
 
 1. Clonar o repositorio:
-   `git clone [https://github.com/GSWcomputer/mail-warmup-stack.git](https://github.com/GSWcomputer/mail-warmup-stack.git) && cd mail-warmup-stack`
+   `git clone https://github.com/GSWcomputer/mail-warmup-stack.git && cd mail-warmup-stack`
 
 2. Parte 1 — Servidor de envio e aquecimento:
    `sudo bash 01-servidor-envio/setup-mail-vps.sh`
