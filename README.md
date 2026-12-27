@@ -34,3 +34,26 @@ Desenvolvido por **Gilliardson Severo Wanderley** (`GSWcomputer`), o projeto res
 - Em multi-dominio no mesmo IP, o PTR unico favorece envio direto no dominio principal e uso de relay nos demais.
 - Recomenda-se proxy reverso TLS ou firewall por IP/VPN diante do painel :8088 em producao.
 - Proximo passo de portifolio: adicionar shellcheck, testes unitarios de parser e diagrama SVG no repositorio.
+
+---
+
+## 👨‍💻 Sobre Mim
+
+<table>
+  <tr>
+    <td width="160" align="center" valign="middle">
+      <img src="assets/perfil.jpg" width="140" alt="Gilliardson Severo Wanderley" style="border-radius: 50%;" />
+    </td>
+    <td valign="middle">
+      <h3>Gilliardson Severo Wanderley</h3>
+      <strong>Administrador de Redes & Desenvolvedor Python</strong><br><br>
+      Sou um desenvolvedor focado em transformar desafios complexos em ferramentas produtivas. Com background em Administração de Redes e Cybersecurity, aplico rigor técnico e boas práticas de arquitetura em cada linha de código.
+      <br><br>
+      📫 <strong>Conecte-se comigo:</strong><br>
+      <a href="https://www.linkedin.com/in/gilliardson-swy">LinkedIn</a> •
+      <a href="mailto:gilliardson.swy@gmail.com">gilliardson.swy@gmail.com</a>
+      <br><br>
+      <em>"Transformando linhas de código em produtividade financeira."</em>
+    </td>
+  </tr>
+</table>
